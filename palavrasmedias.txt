@@ -1,0 +1,10 @@
+brasil;Maior pais da America do Sul;medio
+argentina;Pais vizinho do Brasil conhecido pelo tango;medio
+oceania;Continente formado por varias ilhas;medio
+amazonia;Maior floresta tropical do mundo;medio
+deserto;Regiao com pouca chuva e vegetacao;medio
+vulcao;Estrutura geologica que expele lava;medio
+canada;Pais conhecido pelo clima frio;medio
+egito;Pais famoso pelas piramides;medio
+japao;Pais asiatico conhecido pela tecnologia;medio
+oceano;Grande massa de agua salgada;medio

@@ -1,0 +1,10 @@
+atomo;Menor unidade basica da materia;dificil
+molecula;Conjunto de atomos ligados;dificil
+carbono;Elemento essencial para a vida;dificil
+hidrogenio;Elemento mais abundante do universo;dificil
+nitrogenio;Gas presente em grande quantidade no ar;dificil
+eletrolise;Processo quimico realizado com eletricidade;dificil
+catalisador;Substancia que acelera reacoes quimicas;dificil
+radioatividade;Emissao de energia por atomos instaveis;dificil
+protons;Particulas positivas presentes no nucleo;dificil
+solubilidade;Capacidade de uma substancia se dissolver;dificil

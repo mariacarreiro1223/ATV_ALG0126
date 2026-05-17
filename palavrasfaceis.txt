@@ -1,0 +1,10 @@
+gato;Animal domestico conhecido por miar;facil
+cachorro;Animal conhecido como melhor amigo do homem;facil
+leao;Felino conhecido como rei da selva;facil
+girafa;Animal com pescoco muito longo;facil
+elefante;Maior animal terrestre do mundo;facil
+macaco;Animal que vive em arvores e gosta de bananas;facil
+coelho;Animal pequeno com orelhas grandes;facil
+zebra;Animal com listras pretas e brancas;facil
+urso;Animal grande que pode hibernar;facil
+pinguim;Ave que vive em regioes frias;facil

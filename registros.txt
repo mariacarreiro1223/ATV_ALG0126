@@ -1,0 +1,7 @@
+16/05/2026 11:13;Madu;40 pontos ;4 tentativas;gato
+16/05/2026 11:17;carlos;60 pontos ;6 tentativas;amazonia
+16/05/2026 11:19;lorenzo;50 pontos ;8 tentativas;carbono
+16/05/2026 11:20;lorenzo;60 pontos ;6 tentativas;protons
+16/05/2026 11:22;lorenzo;60 pontos ;8 tentativas;pinguim
+16/05/2026 11:24;lorenzo;50 pontos ;5 tentativas;egito
+16/05/2026 11:27;lorenzo;75 pontos ;9 tentativas;radioatividade

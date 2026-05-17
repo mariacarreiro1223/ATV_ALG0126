@@ -1,0 +1,17 @@
+REGRAS DO JOGO:
+O objetivo do jogo é descobrir a palavra secreta.
+O jogador deve digitar uma letra por vez.
+Cada palavra possui uma dica para auxiliar o jogador.
+Caso a letra exista na palavra, ela será revelada e o jogador ganha 10 pontos.
+Caso a letra não exista, o jogador perderá uma tentativa e 5 pontos.
+
+
+NÍVEIS DE DIFICULDADE:
+Fácil: tema Animais - 6 tentativas
+Médio: tema Geografia - 5 tentativas
+Difícil: tema Química - 7 tentativas
+
+A pontuação nunca pode ficar negativa.
+O jogador vence ao descobrir toda a palavra antes do limite de erros.
+Caso o limite de tentativas seja atingido, a partida será encerrada.
+
